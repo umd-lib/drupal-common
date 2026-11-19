@@ -27,7 +27,7 @@
         "drupal/core-recommended": "^10",
         "drupal/ctools": "^4.0",
         "drupal/devel": "^5.0",
-        "drupal/easy_email": "^2.1@beta",
+        "drupal/easy_email": "^2.2.x-dev",
         "drupal/facets": "^2.0",
         "drupal/ldap": "^4.4",
         "drupal/mailsystem": "^4.4",
