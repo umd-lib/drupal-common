@@ -63,3 +63,6 @@ web/themes/README.txt
 web/INSTALL.txt
 web/robots.txt
 web/sites/example.sites.php
+
+recipes/
+web/autoload_runtime.php
