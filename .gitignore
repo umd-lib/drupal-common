@@ -69,3 +69,5 @@ web/libraries
 web/sites/development.services.yml
 .gitattributes
 recipes/
+web/index.php
+web/update.php
