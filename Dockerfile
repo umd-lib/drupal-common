@@ -1,4 +1,4 @@
-FROM drupal:11.4.11-php8.4-apache
+FROM drupal:11.4-php8.4-apache
 
 # Install necessary packages
 RUN seq 1 8 | xargs -I{} mkdir -p /usr/share/man/man{} && \
