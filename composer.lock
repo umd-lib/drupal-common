@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "41c3a49da02bf7cae942a9cdbcc9d708",
+    "content-hash": "142ea93e8543efdb8b81c5529793b3f8",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -3863,66 +3863,6 @@
                 "source": "https://git.drupal.org/project/masquerade.git",
                 "issues": "https://www.drupal.org/project/issues/masquerade",
                 "irc": "irc://irc.freenode.org/drupal-contribute"
-            }
-        },
-        {
-            "name": "drupal/masquerade_log",
-            "version": "2.0.0",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/masquerade_log.git",
-                "reference": "2.0.0"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/masquerade_log-2.0.0.zip",
-                "reference": "2.0.0",
-                "shasum": "c3b24b0135904d1150f093d6af45da642473ab43"
-            },
-            "require": {
-                "drupal/core": "^9.5 || ^10 || ^11",
-                "drupal/masquerade": ">2.0-rc4"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "2.0.0",
-                    "datestamp": "1738892950",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0+"
-            ],
-            "authors": [
-                {
-                    "name": "Claudiu Cristea",
-                    "homepage": "https://www.drupal.org/user/56348",
-                    "email": "clau.cristea@gmail.com",
-                    "role": "Maintainer"
-                },
-                {
-                    "name": "dimilias",
-                    "homepage": "https://www.drupal.org/user/2578708"
-                },
-                {
-                    "name": "pfrenssen",
-                    "homepage": "https://www.drupal.org/user/382067"
-                },
-                {
-                    "name": "trackleft2",
-                    "homepage": "https://www.drupal.org/user/2860655"
-                }
-            ],
-            "description": "Allows to record also the original user in logger event.",
-            "homepage": "https://www.drupal.org/project/masquerade_log",
-            "support": {
-                "source": "https://git.drupalcode.org/project/masquerade_log",
-                "issues": "https://www.drupal.org/project/issues/masquerade_log"
             }
         },
         {
